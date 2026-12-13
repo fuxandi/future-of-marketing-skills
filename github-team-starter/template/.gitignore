@@ -1,0 +1,16 @@
+# Secrets and local settings
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Data exports (keep raw customer data out of the repo)
+*.csv
+*.xlsx
+exports/
+
+# System files
+.DS_Store
