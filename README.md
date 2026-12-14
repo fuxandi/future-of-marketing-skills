@@ -9,6 +9,7 @@ Each folder belongs to one article. The article explains the thinking and the st
 | Folder | What it does | Article |
 |---|---|---|
 | [marketing-ops-starter](marketing-ops-starter) | Automates a recurring marketing or sales process: picks the process, interviews you, writes the project files and a rubric, and sets up three starter automations. | How to Automate Your Marketing and Sales in 2027 |
+| [github-team-starter](github-team-starter) | Sets up a shared GitHub repository for a marketing team that works with Claude: interviews you, writes CLAUDE.md and context files, builds team skills and turns weekly corrections into rules, all through pull requests. | GitHub for Marketers: The Team Playbook |
 
 ## How to install a skill
 
